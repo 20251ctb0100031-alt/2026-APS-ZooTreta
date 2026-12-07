@@ -1,5 +1,14 @@
-Apresentação do Projeto ZOOTreta
+# ZooTreta
 
-O ZooTreta é um sistema desenvolvido para facilitar o controle das informações dos animais de um zoológico, que atualmente são mantidas em diferentes registros. O sistema centraliza dados sobre alimentação, situação, localização, cuidados e atendimentos veterinários, permitindo que os funcionários consultem essas informações de forma rápida. Funcionários e responsáveis pelo zoológico podem cadastrar animais, atualizar seus dados e acompanhar suas necessidades. O sistema funciona pelo navegador e permite que apenas funcionários autorizados alterem as informações dos animais.
+Sistema web desenvolvido para centralizar e facilitar o controle das informações dos animais de um zoológico.
 
-Feito por: Fernando Henrique Ramos
+**Autoria:** Fernando Henrique Ramos  
+**Cliente:** Administração e equipe técnica do zoológico  
+
+---
+
+## Apresentação do Projeto
+
+O **ZooTreta** é um sistema web desenvolvido para centralizar e facilitar o controle das informações dos animais de um zoológico, que anteriormente eram mantidas em registros dispersos. A plataforma reúne dados sobre alimentação, situação de saúde, localização, cuidados diários e atendimentos veterinários, permitindo que a equipe consulte essas informações de forma rápida e organizada. 
+
+Funcionários e responsáveis veterinários podem cadastrar animais, registrar atendimentos e alimentação, atualizar dados e acompanhar as necessidades de cada indivíduo. O sistema é acessado diretamente pelo navegador e garante que apenas usuários identificados e autorizados realizem alterações nos registros.
